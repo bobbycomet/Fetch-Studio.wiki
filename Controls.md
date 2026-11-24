@@ -1,4 +1,6 @@
-# Fetch Studio — Controls & Hotkeys
+[← Home](Home) · [Node Reference](Node-Reference)
+
+# Controls & Hotkeys
 
 ## Global hotkeys
 
