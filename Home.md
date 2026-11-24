@@ -12,6 +12,7 @@ every new terminal shows your design.
 |------|--------------|
 | **[Node Reference](Node-Reference)** | Every node, every setting, and exactly what each one shows in the terminal |
 | **[Controls](Controls)** | Mouse, keyboard and hotkeys for the graph, the ASCII Designer and the lesson |
+| **[Images and GIFs](Images-and-GIFs)** | How images and Gifs are handled in the logo node |
 
 ## Quick start
 
