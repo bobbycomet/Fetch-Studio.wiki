@@ -57,7 +57,7 @@ A typical result (advanced preset):
 | Setting | What it does |
 |---------|--------------|
 | **Source** | `auto`: the Arch logo on Arch, CachyOS, Manjaro and EndeavourOS, otherwise Tux. `tux` / `arch`: built-in ASCII art. `file`: your own image, GIF or text file. |
-| **Image / GIF / text file** | PNG, JPG, GIF, WebP or BMP become color half-block art (soft transparent edges blend into the Output background). A `.txt` file is shown as-is. The file is copied into the project so it travels in the export zip. |
+| **Image / GIF / text file** | PNG, JPG, GIF, WebP or BMP become color half-block art (soft transparent edges blend into the Output background). A `.txt` file is shown as-is. The file is copied into the project so it travels in the export zip. Version 1.3.0 adds kitty, iterm, and sixel. Check [Images and GIFs](Images-and-GIFs) |
 | **Image width** | Columns used by an image (8-200, default 72). Higher is sharper but wider. |
 | **Color** | Color of text logos. |
 | **Gradient** | `none`, `horizontal`, `vertical`, `diagonal` or `radial`, blending Color → Gradient color 2 → Gradient color 3. *(modern only)* |
