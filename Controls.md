@@ -1,4 +1,4 @@
-[← Home](Home) · [Node Reference](Node-Reference)
+[← Home](Home) · [Node Reference](Node-Reference) · [Security](Security)
 
 # Controls & Hotkeys
 
@@ -13,8 +13,9 @@
 | **Ctrl+E** | Export `fetchstudio(name).zip` (graph + images/GIFs) |
 | **Ctrl+B** | Build and install to your shell |
 | **F1** | Open / resume the interactive lesson |
+| **F5** | Refresh the preview (re-reads every live value: memory, uptime, temperatures, `cal`…) |
 
-*Remove* (uninstall) and *Classic mode* are toolbar buttons with no hotkey.
+*Remove* (uninstall), *Settings* and *Classic mode* are toolbar buttons with no hotkey.
 Auto-save runs every 10 minutes. On exit, New, Open or Import with unsaved changes you are asked to Save, Discard or Cancel.
 
 ## Node Graph tab
@@ -29,7 +30,7 @@ Auto-save runs every 10 minutes. On exit, New, Open or Import with unsaved chang
 | **Ctrl + scroll** | Zoom in / out |
 | **Right-click** | Options menu (see below) |
 | **Left-drag a node** | Move it (its vertical position sets its order in the terminal) |
-| **Click a node** | Select it and edit its properties in the panel on the right |
+| **Click a node** | Select it and edit its properties in the tabbed panel on the right |
 | **Drag from a round port** to another port | Connect a node to Output (output ports are on the right of a node, Output's input port is on its left; you can start from either end) |
 | **Double-click a group** | Collapse / expand it |
 | **Double-click a Custom Logo node** | Open it in the ASCII Designer |
@@ -47,7 +48,26 @@ Auto-save runs every 10 minutes. On exit, New, Open or Import with unsaved chang
 * On a group, or a node inside one: **Collapse / Expand group**, **Rename group…**, **Ungroup**
 * On a Custom Logo node: **Edit in ASCII Designer**
 * On a connection line: **Remove connection**
+* Nodes whose custom command is not trusted show a `⚠ cmd` badge (`⛔ cmd` if blocked)
 * **Delete selected nodes**
+
+## Properties panel
+
+Settings are grouped in tabs. Fetch Studio remembers the last tab you used for each node type.
+
+| Node | Tabs |
+|------|------|
+| Output | Layout · Colors · Animation |
+| Logo | Source · Colors · Animation |
+| Custom Logo | Logo |
+| Title | Title · Colors |
+| Info | Readout · Items (grouped readouts) · Colors |
+| Meter bar | Meters · Colors |
+| Divider | Line · Colors |
+| Color bar | Color bar |
+| Custom String | Text · Colors |
+
+A tab only appears when it has something to show (Items only for grouped readouts, Animation hidden in Classic mode). Choosing a grouped readout jumps to its **Items** tab; choosing a plain readout goes back to **Readout**.
 
 ## ASCII Designer tab
 
