@@ -2,7 +2,7 @@
 
 Fetch Studio can use a picture or an animated GIF as your terminal logo. This page explains what happens to the image from the moment you pick it to the moment it shows up in a terminal, and how to fix it when it doesn't look right.
 
-*Applies to Fetch Studio 1.3.0 and newer.*
+*Applies to Fetch Studio 1.3.0 and newer (unchanged in 2.0.0).*
 
 ---
 
