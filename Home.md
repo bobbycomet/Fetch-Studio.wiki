@@ -10,7 +10,7 @@ every new terminal shows your design.
 
 | Page | What's in it |
 |------|--------------|
-| **[Node Reference](Node-Reference)** | Every node, every setting, and exactly what each one shows in the terminal |
+| **[Node Reference](Node-Reference)** | Every node, every setting, every grouped readout, and exactly what each one shows in the terminal |
 | **[Controls](Controls)** | Mouse, keyboard and hotkeys for the graph, the ASCII Designer and the lesson |
 | **[Images and GIFs](Images-and-GIFs)** | How images and Gifs are handled in the logo node |
 
@@ -40,6 +40,7 @@ when you use them). **Remove** undoes it. The script only reads system informati
 
 ## More
 
+* **Grouped readouts:** the Info node's Environment, Clock, Storage, Network, Hardware and Services entries are groups with tick boxes. Tick only what you want, stacked or inline. Live meters (CPU frequency, GPU, network) are Meter bar options. Slow hardware lookups are cached so your terminal stays fast.
 * **Animation lifetime:** `intro` plays once when the terminal opens, then stops. `live` keeps animating in place until you run your first command, because a terminal can't redraw text that has scrolled away.
 * **ASCII Designer tab:** draw your own logo, pick symbols from a palette (drag and drop), add gradients and animation, and save it as a node. Share it as a `.fsnode` file; imports are validated and can never run code.
 * **Saving:** auto-save every 10 minutes, Ctrl+S, and a prompt when you exit or switch projects with unsaved changes.
